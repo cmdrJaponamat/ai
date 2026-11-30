@@ -4,9 +4,11 @@
 
 ## Свежесть Инвентаря
 
-- package_versions: status=fresh, age_hours=0.0, ttl_hours=72, invalidated=False
-- user_services: status=fresh, age_hours=0.0, ttl_hours=24, invalidated=False
-- tool_paths: status=fresh, age_hours=0.0, ttl_hours=72, invalidated=False
+- package_versions: status=stale, age_hours=1750.0, ttl_hours=72, invalidated=True
+- user_services: status=stale, age_hours=1750.0, ttl_hours=24, invalidated=False
+- tool_paths: status=stale, age_hours=1750.0, ttl_hours=72, invalidated=True
+
+Обновление 2026-11-30: установлен `dosfstools 4.2-5` (`/usr/bin/mkfs.fat`, версия 4.2) для подготовки SSD. Разделы package_versions и tool_paths помечены stale/invalidated; остальной инвентарь устарел по TTL.
 
 ## Система
 

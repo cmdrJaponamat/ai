@@ -1,0 +1,14 @@
+label: gpt
+label-id: B20867FD-ED22-4013-B75E-622D33E08C8A
+device: /dev/disk/by-id/usb-JMicron_Tech_DD56419883893-0:0
+unit: sectors
+first-lba: 34
+last-lba: 1000215182
+sector-size: 512
+
+/dev/disk/by-id/usb-JMicron_Tech_DD56419883893-0:0-part1 : start=        2048, size=      409600, type=C12A7328-F81F-11D2-BA4B-00A0C93EC93B, uuid=BF1C76EB-7273-452E-A953-ECEC0FBC6F27, name="EFI system partition", attrs="GUID:63"
+/dev/disk/by-id/usb-JMicron_Tech_DD56419883893-0:0-part2 : start=      411648, size=       32768, type=E3C9E316-0B5C-4DB8-817D-F92DF00215AE, uuid=6FA3DEA5-FB51-43D9-83F0-D1729F30DBF9, name="Microsoft reserved partition", attrs="GUID:63"
+/dev/disk/by-id/usb-JMicron_Tech_DD56419883893-0:0-part3 : start=      444416, size=   954679296, type=EBD0A0A2-B9E5-4433-87C0-68B6B72699C7, uuid=A1660DD9-3484-4151-8E20-D166A80E7289, name="Basic data partition"
+/dev/disk/by-id/usb-JMicron_Tech_DD56419883893-0:0-part4 : start=   955125760, size=     1048576, type=DE94BBA4-06D1-4D40-A16A-BFD50179D6AC, uuid=6C97AB50-79C1-4514-9F92-A6550B6720AE, name="Basic data partition", attrs="RequiredPartition GUID:63"
+/dev/disk/by-id/usb-JMicron_Tech_DD56419883893-0:0-part5 : start=   956174336, size=    41943040, type=DE94BBA4-06D1-4D40-A16A-BFD50179D6AC, uuid=D4AB7FA7-3C26-4BF2-B7DA-0374F8FFF3B9, name="Basic data partition", attrs="RequiredPartition"
+/dev/disk/by-id/usb-JMicron_Tech_DD56419883893-0:0-part6 : start=   998117376, size=     2097152, type=DE94BBA4-06D1-4D40-A16A-BFD50179D6AC, uuid=B60288E7-8DCA-4353-9E3B-8B6BF6665BDE, name="Basic data partition", attrs="RequiredPartition GUID:63"

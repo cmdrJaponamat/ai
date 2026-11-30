@@ -7,15 +7,15 @@
     "tool_paths_hours": 72
   },
   "freshness_state": {
-    "package_versions": { "age_hours": 0.0, "ttl_hours": 72, "status": "fresh", "invalidated": false, "invalidation_reason": null, "invalidated_at": null },
-    "user_services": { "age_hours": 0.0, "ttl_hours": 24, "status": "fresh", "invalidated": false, "invalidation_reason": null, "invalidated_at": null },
-    "tool_paths": { "age_hours": 0.0, "ttl_hours": 72, "status": "fresh", "invalidated": false, "invalidation_reason": null, "invalidated_at": null }
+    "package_versions": {"age_hours": 1750.0, "ttl_hours": 72, "status": "stale", "invalidated": true, "invalidation_reason": "dosfstools 4.2-5 installed during Arch SSD migration", "invalidated_at": "2026-11-30T16:41:31+03:00"},
+    "user_services": {"age_hours": 1750.0, "ttl_hours": 24, "status": "stale", "invalidated": false, "invalidation_reason": null, "invalidated_at": null},
+    "tool_paths": {"age_hours": 1750.0, "ttl_hours": 72, "status": "stale", "invalidated": true, "invalidation_reason": "dosfstools 4.2-5 installed during Arch SSD migration", "invalidated_at": "2026-11-30T16:41:31+03:00"}
   },
   "invalidation": {
     "sections": {
-      "package_versions": { "active": false, "reason": null, "invalidated_at": null },
+      "package_versions": {"active": true, "reason": "dosfstools 4.2-5 installed during Arch SSD migration", "invalidated_at": "2026-11-30T16:41:31+03:00"},
       "user_services": { "active": false, "reason": null, "invalidated_at": null },
-      "tool_paths": { "active": false, "reason": null, "invalidated_at": null }
+      "tool_paths": {"active": true, "reason": "dosfstools 4.2-5 installed during Arch SSD migration", "invalidated_at": "2026-11-30T16:41:31+03:00"}
     }
   },
   "system": {
@@ -40,6 +40,7 @@
     "package_manager": "pacman"
   },
   "tools": {
+    "mkfs.fat": {"name": "mkfs.fat", "installed": true, "path": "/usr/bin/mkfs.fat", "version": "4.2", "checked_at": "2026-11-30T16:41:31+03:00"},
     "pacman": { "name": "pacman", "installed": true, "path": "/usr/bin/pacman", "version": "Pacman v7.1.0 - libalpm v15.0.0", "checked_at": "2026-09-18T18:41:16+03:00" },
     "systemctl": { "name": "systemctl", "installed": true, "path": "/usr/bin/systemctl", "version": "systemd 261 (261.3-1-arch)", "checked_at": "2026-09-18T18:43:19+03:00" },
     "python3": { "name": "python3", "installed": true, "path": "/usr/bin/python3", "version": "Python 3.14.7", "checked_at": "2026-09-18T18:41:16+03:00" },
@@ -65,6 +66,7 @@
     "podman": { "name": "podman", "installed": false, "path": null, "version": null, "checked_at": "2026-09-18T18:41:16+03:00" }
   },
   "packages": {
+    "dosfstools": {"installed": true, "version": "4.2-5", "checked_at": "2026-11-30T16:41:31+03:00"},
     "pacman": { "installed": true, "version": "7.1.0.r9.g54d9411-2", "checked_at": "2026-09-18T18:42:55+03:00" },
     "git": { "installed": true, "version": "2.55.0-1", "checked_at": "2026-09-18T18:42:55+03:00" },
     "python": { "installed": true, "version": "3.14.7-1", "checked_at": "2026-09-18T18:42:55+03:00" },
